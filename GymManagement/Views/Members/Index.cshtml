@@ -1,0 +1,19 @@
+﻿@model List<Member>
+
+<h2>Gym Members</h2>
+
+<table class="table">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+    @foreach (var m in Model)
+    {
+        <tr>
+            <td>@m.Id</td>
+            <td>@m.Name</td>
+            <td>@m.Age</td>
+        </tr>
+    }
+</table>
